@@ -1,179 +1,70 @@
-<p align="center">
-  <img style="width:8rem; height:auto" src="https://icon-library.com/images/icon-programmer/icon-programmer-14.jpg" >
-</p>
-
-<h1 align="center">Hi, I'm JOYEL GEORGE <img width="30px" src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif"></h1>
-<h3 font-size="20" align="center">A passionate full stack developer.</h3>
-
-
-- 🌱 I’m currently working at @**ATAI** <img align="right" style="width:16rem; height:auto"  src="https://raw.githubusercontent.com/gist/obernardovieira/f4ec9b75736a98be5f6198f5ae40b897/raw/2546374e14122f5c0a8c7cc0c49edd07bf5d14cd/dev.gif"/>
-- 💞 I love new Tech Stuff !!!
-
-- 👨‍💻 All of my projects are available [Joyel42](https://github.com/Joyel42)
-
-- ⚡ Fun fact **Coding is a passion and not profession.**
-
-
-
-<br>
-
-<h2 align="center"><u><b>Knowledge Base</b></u></h2>
+<h1 align="center">Hi, I'm Joyel George 👋</h1>
+<h3 align="center">Backend & ML-systems engineer building computer vision products at ATAI</h3>
 
 <p align="center">
-  <img style="width:26rem; height:auto" src="https://raw.githubusercontent.com/Elanza-48/Elanza-48/41a4790484e268102dfdab2b7c59d440d3ffafab/resources/img/coders-prog.gif"/>
+  Python · Django · Ray · PostgreSQL · Deep-learning inference pipelines
 </p>
-<h3 align="center">Languages</h3>
-<p align="center">
-  <a href="https://www.cprogramming.com/" target="_blank"> 
-    <img src="https://img.shields.io/badge/C%20programming-A8B9CC.svg?style=for-the-badge&logo=c&logoColor=white"
-      alt="c"/>
-  </a>
-  <a href="https://www.java.com" target="_blank"> 
-    <img src="https://img.shields.io/badge/Java-007396.svg?style=for-the-badge&logo=java&logoColor=white" 
-      alt="java"/> 
-  </a>
-   <a href="https://www.python.org/" target="_blank"> 
-    <img src="https://img.shields.io/badge/Python-1572B6.svg?style=for-the-badge&logo=python&logoColor=white"
-      alt="python"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> 
-    <img src="https://img.shields.io/badge/Javascript-F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black"
-      alt="javascript"/> 
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank"> 
-    <img src="https://img.shields.io/badge/html-E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"
-      alt="html5"/> 
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank">
-    <img src="https://img.shields.io/badge/css-1572B6.svg?style=for-the-badge&logo=css3&logoColor=white"
-      alt="css3"/>
-  </a>
-  <a href="https://www.typescriptlang.org/" target="_blank"> 
-    <img src="https://img.shields.io/badge/typescript-3178C6.svg?style=for-the-badge&logo=typescript&logoColor=white"
-      alt="typescript"/>
-  </a>
-</p>
-
-<h3 align="center">Frontend</h3>
-<p align="center">
-      <a href="https://getbootstrap.com" target="_blank">
-    <img src="https://img.shields.io/badge/bootstrap-7952B3.svg?style=for-the-badge&logo=bootstrap&logoColor=white"
-      alt="bootstrap"/>
-  </a>
-  <a href="https://angular.io/" target="_blank">
-    <img src="https://img.shields.io/badge/Angular-00D1B2.svg?style=for-the-badge&logo=angular&logoColor=white"
-      alt="angular"/>
-  </a>
-  <a href="https://figma.com" target="_blank"> 
-    <img src="https://img.shields.io/badge/figma-764ABC.svg?style=for-the-badge&logo=figma&logoColor=white" alt="figma"/> 
-  </a> 
-  </a>
-</p>
-
-<h3 align="center">Backend</h3>
-<p align="center">
-  <a href="https://nodejs.org" target="_blank"> 
-    <img src="https://img.shields.io/badge/node.js-339933.svg?style=for-the-badge&logo=nodedotjs&logoColor=white"
-      alt="nodejs"/> 
-  </a>
-  <a href="https://www.djangoproject.com/" target="_blank">
-    <img src="https://img.shields.io/badge/django-000000.svg?style=for-the-badge&logo=django&logoColor=white"
-      alt="django" />
-</p>
-
-<h3 align="center">Database</h3>
-<p align="center">
-  <a href="https://www.postgresql.org" target="_blank"> 
-    <img src="https://img.shields.io/badge/postgreSQL-4169E1.svg?style=for-the-badge&logo=postgresql&logoColor=white"
-      alt="postgresql"/> 
-  </a>
-  <a href="https://www.microsoft.com/en-in/sql-server/sql-server-downloads" target="_blank"> 
-    <img src="https://img.shields.io/badge/mssql-DC382D.svg?style=for-the-badge&logo=mssqls&logoColor=white"
-      alt="mssql"/>
-  </a>
-  <a href="https://www.sqlite.org/" target="_blank"> 
-    <img src="https://img.shields.io/badge/sqlite-003B57.svg?style=for-the-badge&logo=sqlite&logoColor=white"
-      alt="sqlite"/> 
-  </a>
-</p>
-
-<h3 align="center">Cloud & Hosting:</h3>
-<p align="center">
-  <a href="https://firebase.google.com/" target="_blank">
-    <img src="https://img.shields.io/badge/firebase-FFCA28.svg?style=for-the-badge&logo=firebase&logoColor=black" alt="firebase"/>
-  </a>
-  <a href="https://aws.amazon.com/" target="_blank">
-    <img src="https://img.shields.io/badge/aws-00C7B7.svg?style=for-the-badge&logo=amazon&logoColor=black" alt="aws"/>
-  </a>
-  <a href="https://cloud.google.com/" target="_blank">
-    <img src="https://img.shields.io/badge/google cloud-00C7B7.svg?style=for-the-badge&logo=googlecloud&logoColor=black" alt="google cloud"/>
-  </a> 
-</p>
-
-<h3 align="center">Version Control & CI/CD</h3>
-<p align="center">
-  <a href="https://git-scm.com/" target="_blank">
-    <img src="https://img.shields.io/badge/git-F05032.svg?style=for-the-badge&logo=git&logoColor=white"
-      alt="git"/>
-  </a>
-  <a href="https://github.com/" target="_blank">
-    <img src="https://img.shields.io/badge/github-181717.svg?style=for-the-badge&logo=github&logoColor=white" alt="github" />
-  </a>
-     <a href="https://www.chef.io/" target="_blank"> 
-    <img src="https://img.shields.io/badge/chef-2496ED.svg?style=for-the-badge&logo=chef&logoColor=white" alt="chef"/> 
-  </a>
-</p>
-
-<h3 align="center">Preferred IDEs  & Tools :</h3>
-<p align="center"> 
-  <a href="https://eclipse.org" target="_blank">
-    <img src="https://img.shields.io/badge/eclipse-2C2255.svg?style=for-the-badge&logo=eclipse&logoColor=white" alt="eclipse IDE"/> 
-  </a>
-  <a href="https://code.visualstudio.com/" target="_blank">
-    <img src="https://img.shields.io/badge/vscode-007ACC.svg?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="vsCode"/> 
-  </a>
-  <a href="https://postman.com" target="_blank"> 
-    <img src="https://img.shields.io/badge/postman-FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white" alt="postman"/>
-  </a>
-  <a href="https://www.virtualbox.org/" target="_blank">
-    <img src="https://img.shields.io/badge/virtualbox-183A61.svg?style=for-the-badge&logo=virtualbox&logoColor=white"
-      alt="virtualbox"/>
-  </a>
-  <a href="https://ubuntu.com/" target="_blank"> 
-    <img src="https://img.shields.io/badge/ubuntu-E95420.svg?style=for-the-badge&logo=ubuntu&logoColor=white" alt="ubuntu"/>
-  </a>
-</p>
-
-----
-
-
-
-<h3 align="center">Reach me</h3>
 
 <p align="center">
-  <a  href="mailto:joyelgeorge42@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="example"/>
-  </a>
-  <a href="mailto:ttc0820036@nttf.co.in?subject=Feedback%20From%20Github&body=Hello," target="_blank">
-    <img src="https://img.shields.io/badge/Outlook-0078D4.svg?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="example"/>
-  </a>
+  <a href="mailto:joyelgeorge42@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/TODO"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/Joyel42"><img src="https://img.shields.io/github/followers/Joyel42?style=for-the-badge&logo=github&label=Followers" alt="Followers"/></a>
 </p>
 
-----
-
-<div align="center">
-<h2 align="center" style="margin: 5px 10px;">Github stats:</h2> 
-
-[![](https://github-readme-stats.vercel.app/api?username=Joyel42&show_icons=true&theme=tokyonight&hide_border=true&locale=en)](https://github.com/Joyel42)
-  <img height="195em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Joyel42&theme=tokyonight&hide_border=true&layout=compact" />
-
-----
-
-<p align="center">
-  <img  src="https://raw.githubusercontent.com/Elanza-48/Elanza-48/main/resources/img/github-contribution-grid-snake.svg"
-    alt="example" />
-</p>
-
-------
-Credit: [JOYEL GEORGE](https://github.com/Joyel42)
 ---
+
+## 🚀 What I do
+
+I work at **ATAI**, a startup building AI-powered computer vision products. I design and ship the backend and data/compute layers that turn models into reliable, low-latency products.
+
+- 🧠 **Inference & ML pipelines**: serving deep-learning CV models, with attention to latency vs. accuracy and GPU memory
+- ⚙️ **Distributed compute**: scaling ML workloads with **Ray**
+- 🏗️ **Backend architecture**: Django services, PostgreSQL schemas, multi-tenant (per-customer) deployments and migrations
+- 📈 **Performance & observability**: profiling bottlenecks, async logging, structured logs (Logstash / OpenSearch)
+- 🔐 **Auth & security**: Keycloak-based auth, secrets hygiene, least-privilege design
+
+## 🎯 Highlights
+
+> Replace with 3–4 real, non-confidential outcomes.
+
+- TODO: e.g. "Cut p95 API latency from X ms to Y ms by moving logging off the event loop"
+- TODO: e.g. "Refactored a monolith into modular Django apps, enabling per-customer migrations"
+- TODO: e.g. "Built a Ray-based batch inference pipeline processing N images/hour"
+
+## 🛠️ Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,django,postgres,docker,kubernetes,linux,git,gitlab,github,aws,gcp,typescript,angular,js&theme=dark" alt="skills"/>
+</p>
+
+| Area | Tools |
+|---|---|
+| Backend | Python, Django, DRF, Celery/async patterns |
+| Compute / ML | Ray, PyTorch, OpenCV, ONNX / TensorRT |
+| Data | PostgreSQL, SQL migrations, MSSQL, SQLite |
+| Infra / DevOps | Docker, CI/CD, Chef, Linux, AWS, GCP |
+| Observability | Logstash, OpenSearch |
+| Frontend (when needed) | Angular, TypeScript, Bootstrap, Figma |
+| Earlier work | Java, C, Node.js |
+
+> Trim anything you don't use today. A shorter, honest list beats a long one.
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Joyel42&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Joyel42&theme=tokyonight&hide_border=true&layout=compact" />
+</p>
+
+## 🌱 Currently
+
+- 🔭 Working on: TODO (public-safe description)
+- 📚 Learning: TODO (e.g. Ray Serve, TensorRT, vector search, LLM tooling)
+- 💬 Ask me about: Django at scale, Ray, CV inference pipelines, Postgres
+
+## ⚡ Philosophy
+
+Simple, readable code over clever code. Measure first, then optimize. Ship the MVP, then harden it.
+
+---
+<p align="center"><i>Coding is a passion, not just a profession.</i></p>
