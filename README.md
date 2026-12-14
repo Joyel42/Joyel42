@@ -1,13 +1,8 @@
 <h1 align="center">Hi, I'm Joyel George 👋</h1>
-<h3 align="center">Backend & ML-systems engineer building computer vision products at ATAI</h3>
-
-<p align="center">
-  Python · Django · Ray · PostgreSQL · Deep-learning inference pipelines
-</p>
+<h3 align="center">Full-stack developer · Backend-focused (Django, FastAPI) · Angular & TypeScript on the front</h3>
 
 <p align="center">
   <a href="mailto:joyelgeorge42@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://www.linkedin.com/in/TODO"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/Joyel42"><img src="https://img.shields.io/github/followers/Joyel42?style=for-the-badge&logo=github&label=Followers" alt="Followers"/></a>
 </p>
 
@@ -15,39 +10,38 @@
 
 ## 🚀 What I do
 
-I work at **ATAI**, a startup building AI-powered computer vision products. I design and ship the backend and data/compute layers that turn models into reliable, low-latency products.
+I'm a full-stack developer at **ATAI**, a startup building AI-powered computer vision products. My focus is the backend: APIs, data layer and services. I started in frontend, so I can take a feature from the database to the Angular UI when the product needs it.
 
-- 🧠 **Inference & ML pipelines**: serving deep-learning CV models, with attention to latency vs. accuracy and GPU memory
-- ⚙️ **Distributed compute**: scaling ML workloads with **Ray**
-- 🏗️ **Backend architecture**: Django services, PostgreSQL schemas, multi-tenant (per-customer) deployments and migrations
-- 📈 **Performance & observability**: profiling bottlenecks, async logging, structured logs (Logstash / OpenSearch)
-- 🔐 **Auth & security**: Keycloak-based auth, secrets hygiene, least-privilege design
+- 🏗️ **Backend**: Django and FastAPI services with clear module boundaries
+- 🗄️ **Data layer**: PostgreSQL schema design, safe migrations, multi-customer / multi-environment setups
+- ⚡ **Async & background work**: Celery tasks, Redis queues and caching
+- 🎨 **Frontend**: Angular, TypeScript and JavaScript UIs, CSP-compliant builds
+- 🔐 **Auth & security**: Keycloak-based authentication, secrets hygiene
+- 📈 **Performance & observability**: profiling request paths, structured logging, Logstash / OpenSearch
 
-## 🎯 Highlights
+## 🎯 Recent work
 
-> Replace with 3–4 real, non-confidential outcomes.
-
-- TODO: e.g. "Cut p95 API latency from X ms to Y ms by moving logging off the event loop"
-- TODO: e.g. "Refactored a monolith into modular Django apps, enabling per-customer migrations"
-- TODO: e.g. "Built a Ray-based batch inference pipeline processing N images/hour"
+- **Modular Django architecture:** split a growing codebase into dedicated apps, moving models and logic into an app of their own with its own logger, so ownership is clear and changes stay local.
+- **Per-customer, per-environment migrations:** reworked Django migrations so each customer and environment can be migrated independently and predictably.
+- **Latency profiling:** measured where request time actually goes (synchronous logging and audit writes on the request path) and designed a path to move logging off the event loop.
+- **Architecture direction:** helped settle on a split where an intermediate layer owns customer-specific logic and the backend focuses on storage and clean APIs, with a sub-500 ms response target.
+- **Frontend hardening:** moved Node-style globals into a shim and updated the Angular app's `index.html` to be CSP-compliant.
 
 ## 🛠️ Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,django,postgres,docker,kubernetes,linux,git,gitlab,github,aws,gcp,typescript,angular,js&theme=dark" alt="skills"/>
+  <img src="https://skillicons.dev/icons?i=python,django,fastapi,postgres,redis,docker,linux,git,gitlab,github,angular,ts,js,html,css&theme=dark" alt="skills"/>
 </p>
 
 | Area | Tools |
 |---|---|
-| Backend | Python, Django, DRF, Celery/async patterns |
-| Compute / ML | Ray, PyTorch, OpenCV, ONNX / TensorRT |
-| Data | PostgreSQL, SQL migrations, MSSQL, SQLite |
-| Infra / DevOps | Docker, CI/CD, Chef, Linux, AWS, GCP |
+| Backend | Python, Django, Django REST Framework, FastAPI |
+| Frontend | Angular, TypeScript, JavaScript, HTML, CSS, Bootstrap |
+| Async / Queues | Celery, Redis |
+| Databases | PostgreSQL, MSSQL, SQLite |
+| Auth | Keycloak |
 | Observability | Logstash, OpenSearch |
-| Frontend (when needed) | Angular, TypeScript, Bootstrap, Figma |
-| Earlier work | Java, C, Node.js |
-
-> Trim anything you don't use today. A shorter, honest list beats a long one.
+| Tools | Git, GitLab, GitHub, Docker, Linux, Postman, VS Code |
 
 ## 📊 GitHub stats
 
@@ -56,15 +50,12 @@ I work at **ATAI**, a startup building AI-powered computer vision products. I de
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Joyel42&theme=tokyonight&hide_border=true&layout=compact" />
 </p>
 
-## 🌱 Currently
+## ⚡ How I work
 
-- 🔭 Working on: TODO (public-safe description)
-- 📚 Learning: TODO (e.g. Ray Serve, TensorRT, vector search, LLM tooling)
-- 💬 Ask me about: Django at scale, Ray, CV inference pipelines, Postgres
-
-## ⚡ Philosophy
-
-Simple, readable code over clever code. Measure first, then optimize. Ship the MVP, then harden it.
+- Simple, readable code over clever code
+- Measure first, then optimize
+- Ship the MVP, then harden it
+- Conventional commits, small PRs, trunk-based development
 
 ---
 <p align="center"><i>Coding is a passion, not just a profession.</i></p>
