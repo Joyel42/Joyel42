@@ -50,12 +50,5 @@ I'm a full-stack developer at **ATAI**, a startup building AI-powered computer v
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Joyel42&theme=tokyonight&hide_border=true&layout=compact" />
 </p>
 
-## ⚡ How I work
-
-- Simple, readable code over clever code
-- Measure first, then optimize
-- Ship the MVP, then harden it
-- Conventional commits, small PRs, trunk-based development
-
 ---
 <p align="center"><i>Coding is a passion, not just a profession.</i></p>
